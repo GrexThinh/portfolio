@@ -1,0 +1,6 @@
+﻿.shph .sh-wrap{z-index:1}
+.shph-commit.sh-commit{width:100%;max-width:420px}
+.shph.is-picture .pg-top{grid-template-columns:minmax(0,1fr) minmax(0,460px)}
+@media (min-width: 810px) and (max-width: 1099.98px){.shph .pg-top{grid-template-columns:minmax(0,1fr)}}
+@media (max-width: 809.98px){.shph .pg-top{grid-template-columns:minmax(0,1fr)}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shph .pg-pic.sh-plate{max-width:560px}}

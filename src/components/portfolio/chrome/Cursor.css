@@ -1,0 +1,6 @@
+﻿.sh-cur{position:fixed;z-index:9990;left:0;top:0;display:flex;align-items:center;gap:10px;pointer-events:none;opacity:0;transition:opacity .25s}
+.sh-cur.is-on{opacity:1}
+.sh-cur i{display:block;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--sh-blue,#4d8dff);box-shadow:0 0 0 1.5px var(--sh-night,#060708);transition:scale .25s cubic-bezier(.2,.8,.2,1)}
+.sh-cur.is-press i{scale:.6}
+.sh-cur span{margin-top:-6px;padding:6px 9px;border-radius:7px;background:var(--sh-ink,#F1F2EC);color:var(--sh-night,#060708);font-size:12px;font-weight:500;line-height:1;white-space:nowrap}
+html.sh-has-cur .sh-sec,html.sh-has-cur .sh-sec *{cursor:none}

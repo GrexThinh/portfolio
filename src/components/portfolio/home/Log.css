@@ -1,0 +1,46 @@
+﻿.shlg-top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:end}
+.shlg-side{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;justify-items:start}
+.shlg-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px}
+.shlg-graph{position:relative;display:grid;grid-template-columns:minmax(0,1fr);margin:72px 0 0;padding:0;list-style:none;--lg:0;--col:176px}
+.shlg .shlg-graph ul{margin:0;padding:0;list-style:none}
+.shlg-line{position:absolute;left:calc(var(--col) + 19px);top:22px;bottom:22px;width:2px;border-radius:2px;background:var(--sh-hair2);pointer-events:none}
+.shlg-line i{position:absolute;inset:0;border-radius:2px;background:var(--sh-acc);transform-origin:50% 0;transform:scaleY(var(--lg));will-change:transform}
+.shlg.is-final .shlg-line i{transform:none}
+.shlg-row{position:relative;display:grid;grid-template-columns:var(--col) 40px minmax(0,1fr) minmax(0,auto);column-gap:0;align-items:start;padding:22px 0 34px}
+.shlg-row:last-child{padding-bottom:22px}
+.shlg-when{display:grid;gap:4px;padding-top:1px;color:var(--sh-fg)}
+.shlg-dates i{font-style:normal;color:var(--sh-mut)}
+.shlg-hash{color:var(--sh-mut)}
+.shlg-rail{position:relative;height:100%}
+.shlg-rail b{position:absolute;left:13px;top:1px;width:14px;height:14px;border-radius:50%;background:var(--sh-bone);box-shadow:inset 0 0 0 2px var(--sh-stone);transition:background-color .35s,box-shadow .35s,scale .45s cubic-bezier(.2,1.6,.4,1)}
+.shlg.sh-well .shlg-rail b{background:var(--sh-night)}
+.shlg-rail b.is-lit,.shlg.is-final .shlg-rail b{background:var(--sh-acc);box-shadow:inset 0 0 0 2px var(--sh-acc),0 0 0 5px color-mix(in srgb,var(--sh-acc) 16%,transparent)}
+.shlg-rail b.is-lit{scale:1.12}
+.shlg-what{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:0 40px 0 16px;max-width:760px}
+.shlg-refs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0;color:var(--sh-mut)}
+.shlg-head{display:inline-flex;align-items:center;gap:8px;color:var(--sh-acc)}
+.shlg-first{color:var(--sh-mut)}
+.shlg-first::before{content:"# ";opacity:.7}
+.shlg-at{color:var(--sh-fg)}
+.shlg-role{margin:0;font-size:28px;line-height:1.08;color:var(--sh-fg);text-wrap:balance}
+.shlg-text{margin:2px 0 0;max-width:38em;font-size:16px;line-height:1.6;color:var(--sh-mut)}
+.shlg-stack{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:300px;padding-top:26px}
+@media (min-width: 810px) and (max-width: 1099.98px){.shlg .shlg-top{grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}}
+@media (max-width: 809.98px){.shlg .shlg-top{grid-template-columns:minmax(0,1fr);gap:22px;align-items:start}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shlg .shlg-graph{--col:150px;margin-top:56px}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shlg .shlg-row{grid-template-columns:var(--col) 40px minmax(0,1fr)}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shlg .shlg-graph .shlg-stack{grid-column:3;justify-content:flex-start;max-width:none;padding:14px 0 0 16px}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shlg .shlg-what{padding-right:0}}
+@media (max-width: 809.98px){.shlg .shlg-graph{--col:0px;margin-top:44px}}
+@media (max-width: 809.98px){.shlg .shlg-line{left:6px;top:20px;bottom:20px}}
+@media (max-width: 809.98px){.shlg .shlg-row{grid-template-columns:30px minmax(0,1fr);padding:16px 0 30px}}
+@media (max-width: 809.98px){.shlg .shlg-row:last-child{padding-bottom:16px}}
+@media (max-width: 809.98px){.shlg .shlg-rail{grid-column:1;grid-row:1 / span 3}}
+@media (max-width: 809.98px){.shlg .shlg-rail b{left:0;top:2px}}
+@media (max-width: 809.98px){.shlg .shlg-when{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 14px;padding:0 0 10px}}
+@media (max-width: 809.98px){.shlg .shlg-what{grid-column:2;padding:0}}
+@media (max-width: 809.98px){.shlg .shlg-graph .shlg-stack{grid-column:2;justify-content:flex-start;max-width:none;padding:14px 0 0}}
+@media (max-width: 809.98px){.shlg .shlg-role{font-size:23px}}
+@media (max-width: 809.98px){.shlg .shlg-text{font-size:15.5px}}
+@media (max-width: 809.98px){.shlg .shlg-ctas .sh-btn{flex:1 1 auto;justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.shlg-rail b{transition:none}.shlg-rail b.is-lit{scale:1}}

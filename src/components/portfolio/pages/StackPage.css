@@ -1,0 +1,50 @@
+﻿.shsp-groups{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(56px,6vw,88px);margin-top:clamp(56px,6vw,88px)}
+.shsp-groups.is-first{margin-top:0}
+.shsp-t{width:100%;margin:0;border-collapse:collapse;border-spacing:0;table-layout:fixed;text-align:left}
+.shsp-t caption{padding:0 0 18px;text-align:left;caption-side:top}
+.shsp-cap{display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+.shsp-gn.sh-mono{color:var(--sh-mut)}
+.shsp-gt{font-size:clamp(26px,2.5vw,36px);line-height:1.05;color:var(--sh-fg)}
+.shsp-gc.sh-mono{margin-left:auto;color:var(--sh-mut)}
+.shsp-t th,.shsp-t td{padding:0;vertical-align:middle;font-weight:inherit}
+.shsp-t thead th{padding:11px 24px 11px 0;border-top:1px solid var(--sh-hair);border-bottom:1px solid var(--sh-hair)}
+.shsp-t thead th:nth-child(1){width:24%}
+.shsp-t thead th:nth-child(2){width:19%}
+.shsp-t thead th:nth-child(3){width:15%}
+.shsp-t tbody th,.shsp-t tbody td{padding:19px 24px 19px 0;border-bottom:1px solid var(--sh-hair)}
+.shsp-t tbody tr>:last-child{padding-right:0}
+.shsp-t tbody tr{transition:background-color .25s}
+.shsp-t tbody tr:hover{background:color-mix(in srgb,var(--sh-ink) 3.5%,transparent)}
+.shsp-name{font-size:clamp(19px,1.6vw,23px);line-height:1.15;color:var(--sh-fg);overflow-wrap:anywhere}
+.shsp-yr{white-space:nowrap}
+.shsp-yv.sh-mono{display:inline-block;min-width:44px;color:var(--sh-fg)}
+.shsp-bar{display:inline-block;vertical-align:middle;width:min(100% - 64px,120px);height:4px;margin-left:12px;border-radius:2px;background:var(--sh-hair)}
+.shsp-bar i{display:block;height:100%;border-radius:2px;background:var(--sh-cyan)}
+.shsp-line{font-size:15.5px;line-height:1.55;color:var(--sh-mut)}
+.shsp-note.sh-lbl{margin:28px 0 0}
+@media (min-width: 810px) and (max-width: 1099.98px){.shsp .shsp-t thead th:nth-child(1){width:25%}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shsp .shsp-t thead th:nth-child(2){width:11%}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shsp .shsp-t thead th:nth-child(3){width:19%}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shsp .shsp-bar{display:none}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shsp .shsp-t tbody th,.shsp .shsp-t tbody td{padding-right:18px}}
+@media (max-width: 809.98px){.shsp .shsp-groups{gap:48px;margin-top:48px}}
+@media (max-width: 809.98px){.shsp .shsp-groups.is-first{margin-top:0}}
+@media (max-width: 809.98px){.shsp .shsp-t,.shsp .shsp-t caption,.shsp .shsp-t tbody{display:block}}
+@media (max-width: 809.98px){.shsp .shsp-t caption{padding-bottom:14px;border-bottom:1px solid var(--sh-hair)}}
+@media (max-width: 809.98px){.shsp .shsp-gt{font-size:26px}}
+@media (max-width: 809.98px){.shsp .shsp-t{position:relative}}
+@media (max-width: 809.98px){.shsp .shsp-t thead,.shsp .shsp-t thead tr,.shsp .shsp-t thead th{display:block;position:absolute;left:0;top:0;width:1px;height:1px;margin:0;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+@media (max-width: 809.98px){.shsp .shsp-t tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px 12px;align-items:center;padding:16px 0 18px;border-bottom:1px solid var(--sh-hair)}}
+@media (max-width: 809.98px){.shsp .shsp-t tbody tr:hover{background:none}}
+@media (max-width: 809.98px){.shsp .shsp-t tbody th,.shsp .shsp-t tbody td{display:block;padding:0;border:0}}
+@media (max-width: 809.98px){.shsp .shsp-name{font-size:19px}}
+@media (max-width: 809.98px){.shsp .shsp-yv.sh-mono{min-width:0;color:var(--sh-mut)}}
+@media (max-width: 809.98px){.shsp .shsp-bar{display:none}}
+@media (max-width: 809.98px){.shsp .shsp-line{grid-column:1 / -1;font-size:15px}}
+@media (max-width: 809.98px){.shsp .shsp-note.sh-lbl{margin-top:22px}}
+/* The source is served with tables not inheriting the page type (12px, normal). */
+.shsp-t{font-size:12px;line-height:normal}
+.shsp-lv.sh-mono{color:var(--sh-fg)}
+.sh-sec .shsp-to.sh-mono{padding:8px 0;color:var(--sh-fg);text-decoration:none;transition:color .25s}
+.sh-sec .shsp-to.sh-mono:hover{color:var(--sh-acc)}
+.shsp-to span{color:var(--sh-acc)}

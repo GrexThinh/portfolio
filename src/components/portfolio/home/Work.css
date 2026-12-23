@@ -1,0 +1,55 @@
+﻿.shwk-top{display:flex;align-items:flex-end;justify-content:space-between;gap:32px 56px;flex-wrap:wrap}
+.shwk-topmore{display:flex;flex:none}
+.shwk-deck{display:flex;flex-direction:column;gap:28px;margin:56px 0 0;padding:0;list-style:none}
+.shwk-li{position:relative;display:block;--k:0}
+.shwk-card.sh-plate{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:10px;height:100%;min-height:var(--mh,0px);padding:10px;transform-origin:50% 0;overflow:hidden}
+.shwk-body{position:relative;display:flex;flex-direction:column;gap:28px;padding:26px 30px 26px 28px}
+.shwk-meta.sh-lbl{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:0}
+.shwk-idx b{font-weight:500;color:var(--sh-acc)}
+.shwk-who{color:var(--sh-fg)}
+.shwk-main{display:flex;flex-direction:column;gap:16px;margin-top:auto}
+.shwk-name{margin:0;font-size:clamp(34px,3.5vw,54px);line-height:1;color:var(--sh-fg);text-wrap:balance}
+.shwk-name a{display:inline-block;color:inherit;text-decoration:none;border-radius:6px}
+.shwk-name .sh-cmp{display:inline}
+.shwk-name .sh-cmp-g{font-size:.72em;line-height:1.38;letter-spacing:0}
+.shwk-line{margin:0;max-width:30em;font-size:17px;line-height:1.5;color:var(--sh-mut)}
+.shwk-role.sh-lbl{margin:0}
+.shwk-foot{display:flex;flex-direction:column;align-items:flex-start;gap:20px;padding-top:24px;border-top:1px solid var(--sh-hair)}
+.shwk-stack{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.shwk-media{position:relative;display:block;min-height:0;border-radius:9px;text-decoration:none}
+.shwk-pic.sh-pic{width:100%;height:100%;min-height:260px}
+.shwk-pic.sh-pic img{transition:scale .9s cubic-bezier(.2,.8,.2,1)}
+.shwk-media:hover .shwk-pic.sh-pic img{scale:1.03}
+.shwk-kind{position:absolute;left:12px;top:12px;display:flex}
+.shwk-dim{position:absolute;inset:0;border-radius:inherit;background:var(--sh-night);opacity:0;pointer-events:none}
+.shwk.is-deck .shwk-li{position:sticky;top:calc(var(--top,88px) + var(--i,0)*var(--step,14px));z-index:calc(1 + var(--i,0))}
+.shwk.is-deck .shwk-card.sh-plate{scale:calc(1 - var(--k,0)*.04);will-change:scale}
+.shwk.is-deck .shwk-dim{opacity:min(.62,calc(var(--k,0)*.3))}
+.shwk.is-deck .shwk-li.is-under .shwk-card{pointer-events:none}
+.shwk.is-deck .shwk-card .is-cov{opacity:0!important;transition:opacity .12s ease}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-deck{margin-top:44px;gap:24px}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-card.sh-plate{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-media{order:-1}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-pic.sh-pic{min-height:240px}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:20px 36px;padding:20px 20px 16px}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-meta{grid-column:1/-1}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-main{margin-top:0;gap:12px}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-foot{padding-top:0;border-top:0;gap:16px}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-name{font-size:38px}}
+@media (min-width: 810px) and (max-width: 1099.98px){.shwk .shwk-line{font-size:16px}}
+@media (max-width: 809.98px){.shwk .shwk-deck{gap:16px;margin-top:36px}}
+@media (max-width: 809.98px){.shwk .shwk-card.sh-plate{grid-template-columns:minmax(0,1fr);min-height:0;padding:8px;gap:0}}
+@media (max-width: 809.98px){.shwk .shwk-media{order:-1}}
+@media (max-width: 809.98px){.shwk .shwk-pic.sh-pic{height:auto;min-height:0}}
+@media (max-width: 809.98px){.shwk .shwk-body{gap:18px;padding:18px 12px 14px}}
+@media (max-width: 809.98px){.shwk .shwk-main{margin-top:0;gap:12px}}
+@media (max-width: 809.98px){.shwk .shwk-name{font-size:clamp(28px,8.6vw,34px)}}
+@media (max-width: 809.98px){.shwk .shwk-line{font-size:15.5px}}
+@media (max-width: 809.98px){.shwk .shwk-foot{gap:16px;padding-top:18px}}
+@media (max-width: 809.98px){.shwk .shwk-btn.sh-btn{width:100%;justify-content:space-between}}
+@media (max-width: 809.98px){.shwk .shwk-top{gap:18px}}
+@media (prefers-reduced-motion:reduce){.shwk .shwk-card.sh-plate{scale:1!important}.shwk .shwk-dim{opacity:0!important}}
+
+/* the source sets the picture ratio inline: auto beside the copy, 16/10 on phone */
+.shwk .shwk-pic.sh-pic{aspect-ratio:auto}
+@media (max-width: 809.98px){.shwk .shwk-pic.sh-pic{aspect-ratio:16/10}}
